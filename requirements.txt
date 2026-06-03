@@ -1,0 +1,10 @@
+streamlit==1.28.1
+fastf1==3.8.3
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
+seaborn
+scipy
+statsmodels
